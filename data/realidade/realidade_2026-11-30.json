@@ -1,0 +1,48 @@
+{
+  "balneario_camboriu": {
+    "status": "provisorio_reanalise",
+    "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-11-30",
+    "periodos": {
+      "madrugada": {
+        "mm": 5.3,
+        "classificacao": "moderada"
+      },
+      "manha": {
+        "mm": 2.0,
+        "classificacao": "garoa"
+      },
+      "tarde": {
+        "mm": 2.1,
+        "classificacao": "garoa"
+      },
+      "noite": {
+        "mm": 0.9,
+        "classificacao": "garoa"
+      }
+    },
+    "total_dia": 10.3
+  },
+  "itajai": {
+    "status": "provisorio_reanalise",
+    "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-11-30",
+    "periodos": {
+      "madrugada": {
+        "mm": 4.4,
+        "classificacao": "moderada"
+      },
+      "manha": {
+        "mm": 1.6,
+        "classificacao": "garoa"
+      },
+      "tarde": {
+        "mm": 2.8,
+        "classificacao": "moderada"
+      },
+      "noite": {
+        "mm": 0.5,
+        "classificacao": "garoa"
+      }
+    },
+    "total_dia": 9.3
+  }
+}
