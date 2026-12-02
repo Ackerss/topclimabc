@@ -1,0 +1,105 @@
+{
+  "data_coleta": "2026-12-02",
+  "locais": {
+    "balneario_camboriu": {
+      "2026-12-02": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.5,
+          "noite": 1.9
+        }
+      },
+      "2026-12-03": {
+        "openweathermap": {
+          "madrugada": 0.4,
+          "manha": 0.9,
+          "tarde": 0.2,
+          "noite": 0.1
+        }
+      },
+      "2026-12-04": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
+        }
+      },
+      "2026-12-05": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
+        }
+      },
+      "2026-12-06": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.3,
+          "tarde": 0.1,
+          "noite": 1.0
+        }
+      },
+      "2026-12-07": {
+        "openweathermap": {
+          "madrugada": 1.4,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
+        }
+      }
+    },
+    "itajai": {
+      "2026-12-02": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.6,
+          "noite": 1.8
+        }
+      },
+      "2026-12-03": {
+        "openweathermap": {
+          "madrugada": 0.9,
+          "manha": 0.9,
+          "tarde": 0.2,
+          "noite": 0.0
+        }
+      },
+      "2026-12-04": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
+        }
+      },
+      "2026-12-05": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
+        }
+      },
+      "2026-12-06": {
+        "openweathermap": {
+          "madrugada": 0.0,
+          "manha": 0.2,
+          "tarde": 0.1,
+          "noite": 1.1
+        }
+      },
+      "2026-12-07": {
+        "openweathermap": {
+          "madrugada": 1.4,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
+        }
+      }
+    }
+  }
+}

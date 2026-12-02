@@ -1,6 +1,6 @@
 {
   "meta": {
-    "atualizado_em": "2026-12-01T00:44:06-03:00",
+    "atualizado_em": "2026-12-02T09:51:21-03:00",
     "hierarquia_fontes": [
       "1. CEMADEN PED (pluviômetros físicos em solo) — PRIMÁRIA",
       "2. Open-Meteo Archive best_match (reanálise ERA5-Land ~9km) — fallback",
@@ -16,28 +16,28 @@
       "ibge": "4202008",
       "ontem": {
         "status_fonte": "provisorio_reanalise",
-        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-11-30",
-        "total_dia": 10.3,
+        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-12-01",
+        "total_dia": 5.7,
         "estacoes_cemaden": [],
         "tem_override_manual": false,
         "periodos": {
           "madrugada": {
-            "mm": 5.3,
-            "classificacao": "moderada",
-            "override": false
-          },
-          "manha": {
-            "mm": 2.0,
-            "classificacao": "garoa",
-            "override": false
-          },
-          "tarde": {
             "mm": 2.1,
             "classificacao": "garoa",
             "override": false
           },
+          "manha": {
+            "mm": 0.4,
+            "classificacao": "garoa",
+            "override": false
+          },
+          "tarde": {
+            "mm": 2.8,
+            "classificacao": "moderada",
+            "override": false
+          },
           "noite": {
-            "mm": 0.9,
+            "mm": 0.4,
             "classificacao": "garoa",
             "override": false
           }
@@ -52,29 +52,29 @@
       "ibge": "4208203",
       "ontem": {
         "status_fonte": "provisorio_reanalise",
-        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-11-30",
-        "total_dia": 9.3,
+        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-12-01",
+        "total_dia": 2.6,
         "estacoes_cemaden": [],
         "tem_override_manual": false,
         "periodos": {
           "madrugada": {
-            "mm": 4.4,
-            "classificacao": "moderada",
+            "mm": 1.2,
+            "classificacao": "garoa",
             "override": false
           },
           "manha": {
-            "mm": 1.6,
+            "mm": 0.4,
             "classificacao": "garoa",
             "override": false
           },
           "tarde": {
-            "mm": 2.8,
-            "classificacao": "moderada",
+            "mm": 1.0,
+            "classificacao": "garoa",
             "override": false
           },
           "noite": {
-            "mm": 0.5,
-            "classificacao": "garoa",
+            "mm": 0.0,
+            "classificacao": "seco",
             "override": false
           }
         }

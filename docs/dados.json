@@ -1,29 +1,29 @@
 {
-  "atualizado_em": "2026-12-01 00:44",
+  "atualizado_em": "2026-12-02 09:51",
   "locais": {
     "balneario_camboriu": {
       "realidade": {
         "status": "provisorio_reanalise",
-        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-11-30",
+        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-12-01",
         "periodos": {
           "madrugada": {
-            "mm": 5.3,
-            "classificacao": "moderada"
-          },
-          "manha": {
-            "mm": 2.0,
-            "classificacao": "garoa"
-          },
-          "tarde": {
             "mm": 2.1,
             "classificacao": "garoa"
           },
+          "manha": {
+            "mm": 0.4,
+            "classificacao": "garoa"
+          },
+          "tarde": {
+            "mm": 2.8,
+            "classificacao": "moderada"
+          },
           "noite": {
-            "mm": 0.9,
+            "mm": 0.4,
             "classificacao": "garoa"
           }
         },
-        "total_dia": 10.3
+        "total_dia": 5.7
       },
       "previsoes": {
         "2026-12-01": {
@@ -36,23 +36,23 @@
         },
         "2026-12-02": {
           "openweathermap": {
-            "madrugada": 4.9,
-            "manha": 0.4,
-            "tarde": 0.1,
-            "noite": 1.7
+            "madrugada": 0.0,
+            "manha": 0.0,
+            "tarde": 0.5,
+            "noite": 1.9
           }
         },
         "2026-12-03": {
           "openweathermap": {
-            "madrugada": 1.1,
-            "manha": 0.6,
-            "tarde": 0.8,
-            "noite": 0.2
+            "madrugada": 0.4,
+            "manha": 0.9,
+            "tarde": 0.2,
+            "noite": 0.1
           }
         },
         "2026-12-04": {
           "openweathermap": {
-            "madrugada": 0.1,
+            "madrugada": 0.0,
             "manha": 0.0,
             "tarde": 0.0,
             "noite": 0.0
@@ -65,32 +65,48 @@
             "tarde": 0.0,
             "noite": 0.0
           }
+        },
+        "2026-12-06": {
+          "openweathermap": {
+            "madrugada": 0.0,
+            "manha": 0.3,
+            "tarde": 0.1,
+            "noite": 1.0
+          }
+        },
+        "2026-12-07": {
+          "openweathermap": {
+            "madrugada": 1.4,
+            "manha": 0.0,
+            "tarde": 0.0,
+            "noite": 0.0
+          }
         }
       }
     },
     "itajai": {
       "realidade": {
         "status": "provisorio_reanalise",
-        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-11-30",
+        "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-12-01",
         "periodos": {
           "madrugada": {
-            "mm": 4.4,
-            "classificacao": "moderada"
+            "mm": 1.2,
+            "classificacao": "garoa"
           },
           "manha": {
-            "mm": 1.6,
+            "mm": 0.4,
             "classificacao": "garoa"
           },
           "tarde": {
-            "mm": 2.8,
-            "classificacao": "moderada"
+            "mm": 1.0,
+            "classificacao": "garoa"
           },
           "noite": {
-            "mm": 0.5,
-            "classificacao": "garoa"
+            "mm": 0.0,
+            "classificacao": "seco"
           }
         },
-        "total_dia": 9.3
+        "total_dia": 2.6
       },
       "previsoes": {
         "2026-12-01": {
@@ -103,23 +119,23 @@
         },
         "2026-12-02": {
           "openweathermap": {
-            "madrugada": 5.4,
-            "manha": 0.7,
-            "tarde": 0.1,
-            "noite": 1.6
+            "madrugada": 0.0,
+            "manha": 0.0,
+            "tarde": 0.6,
+            "noite": 1.8
           }
         },
         "2026-12-03": {
           "openweathermap": {
-            "madrugada": 1.7,
-            "manha": 0.6,
-            "tarde": 0.6,
-            "noite": 0.3
+            "madrugada": 0.9,
+            "manha": 0.9,
+            "tarde": 0.2,
+            "noite": 0.0
           }
         },
         "2026-12-04": {
           "openweathermap": {
-            "madrugada": 0.1,
+            "madrugada": 0.0,
             "manha": 0.0,
             "tarde": 0.0,
             "noite": 0.0
@@ -128,6 +144,22 @@
         "2026-12-05": {
           "openweathermap": {
             "madrugada": 0.0,
+            "manha": 0.0,
+            "tarde": 0.0,
+            "noite": 0.0
+          }
+        },
+        "2026-12-06": {
+          "openweathermap": {
+            "madrugada": 0.0,
+            "manha": 0.2,
+            "tarde": 0.1,
+            "noite": 1.1
+          }
+        },
+        "2026-12-07": {
+          "openweathermap": {
+            "madrugada": 1.4,
             "manha": 0.0,
             "tarde": 0.0,
             "noite": 0.0
