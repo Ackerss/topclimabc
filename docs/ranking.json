@@ -26,7 +26,7 @@
         "modelo": "openweathermap",
         "nome": "OpenWeatherMap",
         "score": 90.1,
-        "amostras": 220,
+        "amostras": 221,
         "is_baseline": false
       },
       {
@@ -40,7 +40,7 @@
         "modelo": "persistencia",
         "nome": "Persistência",
         "score": 84.2,
-        "amostras": 217,
+        "amostras": 218,
         "is_baseline": true
       }
     ],
@@ -49,42 +49,42 @@
         "modelo": "ecmwf_ifs025",
         "nome": "ECMWF IFS",
         "score": 91.8,
-        "amostras": 217,
+        "amostras": 218,
         "is_baseline": false
       },
       {
         "modelo": "icon_seamless",
         "nome": "ICON DWD",
         "score": 89.9,
-        "amostras": 217,
+        "amostras": 218,
         "is_baseline": false
       },
       {
         "modelo": "gfs_seamless",
         "nome": "GFS NCEP",
         "score": 89.4,
-        "amostras": 217,
+        "amostras": 218,
         "is_baseline": false
       },
       {
         "modelo": "openweathermap",
         "nome": "OpenWeatherMap",
         "score": 89.4,
-        "amostras": 219,
+        "amostras": 220,
         "is_baseline": false
       },
       {
         "modelo": "best_match",
         "nome": "Open-Meteo Best",
-        "score": 86.5,
-        "amostras": 217,
+        "score": 86.4,
+        "amostras": 218,
         "is_baseline": false
       },
       {
         "modelo": "persistencia",
         "nome": "Persistência",
         "score": 84.1,
-        "amostras": 216,
+        "amostras": 217,
         "is_baseline": true
       }
     ],
@@ -92,36 +92,36 @@
       {
         "modelo": "gfs_seamless",
         "nome": "GFS NCEP",
-        "score": 86.6,
-        "amostras": 213,
+        "score": 86.7,
+        "amostras": 214,
         "is_baseline": false
       },
       {
         "modelo": "best_match",
         "nome": "Open-Meteo Best",
-        "score": 86.2,
-        "amostras": 213,
+        "score": 86.1,
+        "amostras": 214,
         "is_baseline": false
       },
       {
         "modelo": "ecmwf_ifs025",
         "nome": "ECMWF IFS",
         "score": 85.7,
-        "amostras": 213,
+        "amostras": 214,
         "is_baseline": false
       },
       {
         "modelo": "icon_seamless",
         "nome": "ICON DWD",
         "score": 85.6,
-        "amostras": 213,
+        "amostras": 214,
         "is_baseline": false
       },
       {
         "modelo": "persistencia",
         "nome": "Persistência",
-        "score": 83.7,
-        "amostras": 210,
+        "score": 83.8,
+        "amostras": 211,
         "is_baseline": true
       },
       {
@@ -137,35 +137,35 @@
         "modelo": "icon_seamless",
         "nome": "ICON DWD",
         "score": 86.2,
-        "amostras": 207,
+        "amostras": 208,
         "is_baseline": false
       },
       {
         "modelo": "best_match",
         "nome": "Open-Meteo Best",
         "score": 86.2,
-        "amostras": 207,
+        "amostras": 208,
         "is_baseline": false
       },
       {
         "modelo": "ecmwf_ifs025",
         "nome": "ECMWF IFS",
         "score": 86.1,
-        "amostras": 207,
+        "amostras": 208,
         "is_baseline": false
       },
       {
         "modelo": "gfs_seamless",
         "nome": "GFS NCEP",
         "score": 84.8,
-        "amostras": 207,
+        "amostras": 208,
         "is_baseline": false
       },
       {
         "modelo": "persistencia",
         "nome": "Persistência",
-        "score": 84.0,
-        "amostras": 205,
+        "score": 84.1,
+        "amostras": 206,
         "is_baseline": true
       },
       {
@@ -204,7 +204,7 @@
         "modelo": "openweathermap",
         "nome": "OpenWeatherMap",
         "score": 90.0,
-        "amostras": 220,
+        "amostras": 221,
         "is_baseline": false
       },
       {
@@ -217,8 +217,8 @@
       {
         "modelo": "persistencia",
         "nome": "Persistência",
-        "score": 84.4,
-        "amostras": 218,
+        "score": 84.5,
+        "amostras": 219,
         "is_baseline": true
       }
     ],
@@ -227,79 +227,79 @@
         "modelo": "ecmwf_ifs025",
         "nome": "ECMWF IFS",
         "score": 91.6,
-        "amostras": 218,
+        "amostras": 219,
         "is_baseline": false
       },
       {
         "modelo": "icon_seamless",
         "nome": "ICON DWD",
-        "score": 89.9,
-        "amostras": 218,
+        "score": 90.0,
+        "amostras": 219,
         "is_baseline": false
       },
       {
         "modelo": "openweathermap",
         "nome": "OpenWeatherMap",
         "score": 89.3,
-        "amostras": 219,
+        "amostras": 220,
         "is_baseline": false
       },
       {
         "modelo": "gfs_seamless",
         "nome": "GFS NCEP",
         "score": 89.1,
-        "amostras": 218,
+        "amostras": 219,
         "is_baseline": false
       },
       {
         "modelo": "best_match",
         "nome": "Open-Meteo Best",
-        "score": 86.7,
-        "amostras": 218,
+        "score": 86.6,
+        "amostras": 219,
         "is_baseline": false
       },
       {
         "modelo": "persistencia",
         "nome": "Persistência",
         "score": 84.2,
-        "amostras": 217,
+        "amostras": 218,
         "is_baseline": true
       }
     ],
     "7_dias": [
       {
-        "modelo": "best_match",
-        "nome": "Open-Meteo Best",
+        "modelo": "gfs_seamless",
+        "nome": "GFS NCEP",
         "score": 86.3,
-        "amostras": 214,
+        "amostras": 215,
         "is_baseline": false
       },
       {
-        "modelo": "gfs_seamless",
-        "nome": "GFS NCEP",
+        "modelo": "best_match",
+        "nome": "Open-Meteo Best",
         "score": 86.2,
-        "amostras": 214,
+        "amostras": 215,
         "is_baseline": false
       },
       {
         "modelo": "icon_seamless",
         "nome": "ICON DWD",
         "score": 85.7,
-        "amostras": 214,
+        "amostras": 215,
         "is_baseline": false
       },
       {
         "modelo": "ecmwf_ifs025",
         "nome": "ECMWF IFS",
-        "score": 85.5,
-        "amostras": 214,
+        "score": 85.6,
+        "amostras": 215,
         "is_baseline": false
       },
       {
         "modelo": "persistencia",
         "nome": "Persistência",
-        "score": 83.8,
-        "amostras": 211,
+        "score": 83.9,
+        "amostras": 212,
         "is_baseline": true
       },
       {
@@ -314,36 +314,36 @@
       {
         "modelo": "icon_seamless",
         "nome": "ICON DWD",
-        "score": 86.5,
-        "amostras": 208,
+        "score": 86.4,
+        "amostras": 209,
         "is_baseline": false
       },
       {
         "modelo": "best_match",
         "nome": "Open-Meteo Best",
-        "score": 86.5,
-        "amostras": 208,
+        "score": 86.4,
+        "amostras": 209,
         "is_baseline": false
       },
       {
         "modelo": "ecmwf_ifs025",
         "nome": "ECMWF IFS",
         "score": 86.3,
-        "amostras": 208,
+        "amostras": 209,
         "is_baseline": false
       },
       {
         "modelo": "gfs_seamless",
         "nome": "GFS NCEP",
         "score": 84.8,
-        "amostras": 208,
+        "amostras": 209,
         "is_baseline": false
       },
       {
         "modelo": "persistencia",
         "nome": "Persistência",
-        "score": 84.3,
-        "amostras": 206,
+        "score": 84.4,
+        "amostras": 207,
         "is_baseline": true
       },
       {
