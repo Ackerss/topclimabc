@@ -6017,11 +6017,11 @@
           "classificacao": "garoa"
         },
         "noite": {
-          "mm": 0.2,
+          "mm": 0.1,
           "classificacao": "garoa"
         }
       },
-      "total_dia": 1.6
+      "total_dia": 1.5
     },
     "itajai": {
       "status": "provisorio_reanalise",

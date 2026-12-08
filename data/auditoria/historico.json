@@ -6979,22 +6979,22 @@
     "2026-12-07": {
       "15_dias": {
         "ecmwf_ifs025": 88.5,
-        "gfs_seamless": 88.6,
+        "gfs_seamless": 88.7,
         "icon_seamless": 88.5,
         "best_match": 88.5
       },
       "3_dias": {
-        "ecmwf_ifs025": 99.7,
-        "gfs_seamless": 90.7,
+        "ecmwf_ifs025": 99.6,
+        "gfs_seamless": 90.8,
         "icon_seamless": 88.5,
-        "openweathermap": 90.3,
+        "openweathermap": 90.4,
         "best_match": 88.5
       },
       "1_dia": {
         "ecmwf_ifs025": 99.6,
-        "gfs_seamless": 99.6,
-        "icon_seamless": 94.9,
-        "openweathermap": 95.0,
+        "gfs_seamless": 99.5,
+        "icon_seamless": 94.8,
+        "openweathermap": 94.9,
         "best_match": 88.5
       }
     }
