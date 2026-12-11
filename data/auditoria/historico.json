@@ -7013,6 +7013,22 @@
         "openweathermap": 77.2,
         "best_match": 60.0
       }
+    },
+    "2026-12-10": {
+      "15_dias": {
+        "ecmwf_ifs025": 95.2,
+        "gfs_seamless": 79.9,
+        "icon_seamless": 92.9,
+        "best_match": 92.9,
+        "persistencia": 70.7
+      },
+      "7_dias": {
+        "ecmwf_ifs025": 95.0,
+        "gfs_seamless": 99.6,
+        "icon_seamless": 95.2,
+        "best_match": 92.9,
+        "persistencia": 70.7
+      }
     }
   },
   "itajai": {
@@ -14058,6 +14074,22 @@
         "icon_seamless": 73.2,
         "openweathermap": 59.3,
         "best_match": 63.9
+      }
+    },
+    "2026-12-10": {
+      "15_dias": {
+        "ecmwf_ifs025": 95.1,
+        "gfs_seamless": 89.0,
+        "icon_seamless": 92.9,
+        "best_match": 92.9,
+        "persistencia": 73.2
+      },
+      "7_dias": {
+        "ecmwf_ifs025": 94.8,
+        "gfs_seamless": 97.3,
+        "icon_seamless": 95.2,
+        "best_match": 92.9,
+        "persistencia": 73.2
       }
     }
   }
