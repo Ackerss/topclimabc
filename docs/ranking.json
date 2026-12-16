@@ -268,16 +268,16 @@
     ],
     "7_dias": [
       {
-        "modelo": "gfs_seamless",
-        "nome": "GFS NCEP",
+        "modelo": "best_match",
+        "nome": "Open-Meteo Best",
         "score": 86.2,
         "amostras": 223,
         "is_baseline": false
       },
       {
-        "modelo": "best_match",
-        "nome": "Open-Meteo Best",
-        "score": 86.2,
+        "modelo": "gfs_seamless",
+        "nome": "GFS NCEP",
+        "score": 86.1,
         "amostras": 223,
         "is_baseline": false
       },

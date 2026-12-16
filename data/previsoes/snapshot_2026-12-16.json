@@ -4,21 +4,21 @@
     "balneario_camboriu": {
       "2026-12-16": {
         "ecmwf_ifs025": {
-          "madrugada": 1.0,
-          "manha": 0.1,
-          "tarde": 1.0,
-          "noite": 0.2
+          "madrugada": 0.6,
+          "manha": 3.2,
+          "tarde": 2.5,
+          "noite": 0.0
         },
         "gfs_seamless": {
-          "madrugada": 0.4,
-          "manha": 2.2,
-          "tarde": 2.1,
+          "madrugada": 0.3,
+          "manha": 2.9,
+          "tarde": 1.4,
           "noite": 0.0
         },
         "icon_seamless": {
           "madrugada": 0.0,
-          "manha": 1.5,
-          "tarde": 0.3,
+          "manha": 0.2,
+          "tarde": 0.0,
           "noite": 0.0
         },
         "best_match": {
@@ -28,10 +28,10 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.4,
-          "manha": 0.3,
-          "tarde": 2.2,
-          "noite": 0.3
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
         }
       },
       "2026-12-17": {
@@ -43,9 +43,9 @@
         },
         "gfs_seamless": {
           "madrugada": 0.0,
-          "manha": 0.1,
-          "tarde": 0.1,
-          "noite": 0.3
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.1
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -60,7 +60,7 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.4,
+          "madrugada": 0.0,
           "manha": 0.0,
           "tarde": 0.0,
           "noite": 0.0
@@ -74,10 +74,10 @@
           "noite": 0.0
         },
         "gfs_seamless": {
-          "madrugada": 0.7,
+          "madrugada": 0.3,
           "manha": 0.0,
           "tarde": 0.0,
-          "noite": 5.1
+          "noite": 0.4
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -92,30 +92,30 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.7,
-          "manha": 0.2,
+          "madrugada": 0.2,
+          "manha": 0.1,
           "tarde": 0.0,
-          "noite": 0.5
+          "noite": 0.2
         }
       },
       "2026-12-19": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 12.1,
-          "noite": 11.1
+          "tarde": 13.6,
+          "noite": 18.6
         },
         "gfs_seamless": {
-          "madrugada": 16.9,
-          "manha": 5.9,
-          "tarde": 3.4,
-          "noite": 0.4
+          "madrugada": 10.3,
+          "manha": 6.0,
+          "tarde": 2.8,
+          "noite": 0.7
         },
         "icon_seamless": {
           "madrugada": 0.0,
-          "manha": 1.0,
-          "tarde": 4.7,
-          "noite": 9.5
+          "manha": 0.0,
+          "tarde": 2.6,
+          "noite": 9.2
         },
         "best_match": {
           "madrugada": 0.0,
@@ -124,30 +124,30 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 6.6,
-          "manha": 21.3,
-          "tarde": 1.9,
-          "noite": 0.7
+          "madrugada": 1.9,
+          "manha": 10.6,
+          "tarde": 3.0,
+          "noite": 1.8
         }
       },
       "2026-12-20": {
         "ecmwf_ifs025": {
-          "madrugada": 2.0,
-          "manha": 0.6,
-          "tarde": 2.1,
-          "noite": 1.2
+          "madrugada": 1.1,
+          "manha": 0.3,
+          "tarde": 10.7,
+          "noite": 1.9
         },
         "gfs_seamless": {
-          "madrugada": 0.0,
-          "manha": 0.6,
-          "tarde": 0.7,
-          "noite": 1.1
+          "madrugada": 0.1,
+          "manha": 0.0,
+          "tarde": 0.1,
+          "noite": 0.2
         },
         "icon_seamless": {
-          "madrugada": 5.2,
+          "madrugada": 1.8,
           "manha": 0.0,
           "tarde": 0.6,
-          "noite": 0.0
+          "noite": 2.4
         },
         "best_match": {
           "madrugada": 0.0,
@@ -156,27 +156,27 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.1,
-          "manha": 0.2,
-          "tarde": 1.3,
-          "noite": 2.7
+          "madrugada": 0.5,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
         }
       },
       "2026-12-21": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 1.6,
-          "noite": 2.4
+          "tarde": 3.1,
+          "noite": 1.4
         },
         "gfs_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 1.2
+          "tarde": 0.5,
+          "noite": 0.1
         },
         "icon_seamless": {
-          "madrugada": 0.0,
+          "madrugada": 0.3,
           "manha": 0.0,
           "tarde": 0.0,
           "noite": 0.0
@@ -188,30 +188,30 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.1,
+          "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 0.0,
+          "tarde": 0.1,
           "noite": 0.0
         }
       },
       "2026-12-22": {
         "ecmwf_ifs025": {
-          "madrugada": 0.8,
-          "manha": 0.2,
-          "tarde": 0.6,
-          "noite": 0.4
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 3.2,
+          "noite": 6.4
         },
         "gfs_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 7.2,
-          "noite": 3.6
+          "tarde": 9.8,
+          "noite": 8.5
         },
         "icon_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.4
+          "tarde": 1.0,
+          "noite": 0.5
         },
         "best_match": {
           "madrugada": 0.0,
@@ -223,18 +223,18 @@
       "2026-12-23": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.6
+          "manha": 0.2,
+          "tarde": 0.4,
+          "noite": 0.0
         },
         "gfs_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 15.7,
-          "noite": 2.6
+          "tarde": 5.2,
+          "noite": 4.1
         },
         "icon_seamless": {
-          "madrugada": 0.2,
+          "madrugada": 0.0,
           "manha": 0.0,
           "tarde": 0.0,
           "noite": 0.0
@@ -248,16 +248,16 @@
       },
       "2026-12-24": {
         "ecmwf_ifs025": {
-          "madrugada": 1.2,
-          "manha": 0.6,
-          "tarde": 1.8,
-          "noite": 1.2
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
         },
         "gfs_seamless": {
-          "madrugada": 0.3,
-          "manha": 0.0,
-          "tarde": 0.9,
-          "noite": 0.9
+          "madrugada": 2.7,
+          "manha": 2.0,
+          "tarde": 4.8,
+          "noite": 16.7
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -276,14 +276,14 @@
         "ecmwf_ifs025": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 0.6,
-          "noite": 1.2
+          "tarde": 0.0,
+          "noite": 2.2
         },
         "gfs_seamless": {
           "madrugada": 0.6,
-          "manha": 0.0,
-          "tarde": 0.2,
-          "noite": 3.9
+          "manha": 0.2,
+          "tarde": 5.2,
+          "noite": 7.4
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -300,16 +300,16 @@
       },
       "2026-12-26": {
         "ecmwf_ifs025": {
-          "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 2.4,
-          "noite": 8.4
+          "madrugada": 4.4,
+          "manha": 0.6,
+          "tarde": 2.0,
+          "noite": 1.6
         },
         "gfs_seamless": {
-          "madrugada": 0.4,
+          "madrugada": 0.3,
           "manha": 0.0,
-          "tarde": 0.2,
-          "noite": 7.3
+          "tarde": 13.9,
+          "noite": 28.9
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -326,16 +326,16 @@
       },
       "2026-12-27": {
         "ecmwf_ifs025": {
-          "madrugada": 9.4,
-          "manha": 4.6,
-          "tarde": 0.4,
-          "noite": 0.0
+          "madrugada": 0.0,
+          "manha": 0.6,
+          "tarde": 3.8,
+          "noite": 5.4
         },
         "gfs_seamless": {
-          "madrugada": 0.0,
-          "manha": 0.0,
+          "madrugada": 0.4,
+          "manha": 0.6,
           "tarde": 0.3,
-          "noite": 4.0
+          "noite": 0.0
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -352,15 +352,15 @@
       },
       "2026-12-28": {
         "ecmwf_ifs025": {
-          "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.0
+          "madrugada": 0.4,
+          "manha": 2.8,
+          "tarde": 9.8,
+          "noite": 8.6
         },
         "gfs_seamless": {
-          "madrugada": 9.6,
-          "manha": 0.2,
-          "tarde": 0.0,
+          "madrugada": 0.0,
+          "manha": 0.5,
+          "tarde": 0.7,
           "noite": 0.0
         },
         "icon_seamless": {
@@ -378,16 +378,16 @@
       },
       "2026-12-29": {
         "ecmwf_ifs025": {
-          "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.0
+          "madrugada": 0.4,
+          "manha": 0.4,
+          "tarde": 2.2,
+          "noite": 2.8
         },
         "gfs_seamless": {
-          "madrugada": 0.9,
-          "manha": 2.6,
-          "tarde": 4.0,
-          "noite": 1.8
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.2,
+          "noite": 0.6
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -405,15 +405,15 @@
       "2026-12-30": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
+          "manha": 0.4,
+          "tarde": 2.2,
+          "noite": 2.8
+        },
+        "gfs_seamless": {
+          "madrugada": 0.4,
           "manha": 0.0,
           "tarde": 0.0,
           "noite": 0.0
-        },
-        "gfs_seamless": {
-          "madrugada": 0.3,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.6
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -437,9 +437,9 @@
         },
         "gfs_seamless": {
           "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.0
+          "manha": 0.2,
+          "tarde": 0.9,
+          "noite": 1.6
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -458,22 +458,22 @@
     "itajai": {
       "2026-12-16": {
         "ecmwf_ifs025": {
-          "madrugada": 1.0,
-          "manha": 0.1,
-          "tarde": 1.0,
-          "noite": 0.2
+          "madrugada": 0.6,
+          "manha": 3.2,
+          "tarde": 2.5,
+          "noite": 0.0
         },
         "gfs_seamless": {
-          "madrugada": 0.1,
-          "manha": 1.7,
-          "tarde": 1.5,
+          "madrugada": 0.3,
+          "manha": 2.3,
+          "tarde": 1.4,
           "noite": 0.0
         },
         "icon_seamless": {
           "madrugada": 0.0,
-          "manha": 1.0,
-          "tarde": 0.7,
-          "noite": 0.3
+          "manha": 0.9,
+          "tarde": 0.3,
+          "noite": 0.0
         },
         "best_match": {
           "madrugada": 0.0,
@@ -482,10 +482,10 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.3,
-          "manha": 0.4,
-          "tarde": 2.2,
-          "noite": 0.4
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
         }
       },
       "2026-12-17": {
@@ -497,9 +497,9 @@
         },
         "gfs_seamless": {
           "madrugada": 0.0,
-          "manha": 0.1,
+          "manha": 0.0,
           "tarde": 0.0,
-          "noite": 0.2
+          "noite": 0.0
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -514,7 +514,7 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.4,
+          "madrugada": 0.0,
           "manha": 0.0,
           "tarde": 0.0,
           "noite": 0.0
@@ -528,10 +528,10 @@
           "noite": 0.0
         },
         "gfs_seamless": {
-          "madrugada": 0.2,
+          "madrugada": 0.1,
           "manha": 0.0,
           "tarde": 0.0,
-          "noite": 5.2
+          "noite": 1.1
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -546,30 +546,30 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.5,
-          "manha": 0.2,
+          "madrugada": 0.3,
+          "manha": 0.0,
           "tarde": 0.0,
-          "noite": 0.6
+          "noite": 0.3
         }
       },
       "2026-12-19": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 12.1,
-          "noite": 11.1
+          "tarde": 13.6,
+          "noite": 18.6
         },
         "gfs_seamless": {
-          "madrugada": 27.6,
-          "manha": 7.6,
-          "tarde": 3.2,
-          "noite": 0.3
+          "madrugada": 5.9,
+          "manha": 5.2,
+          "tarde": 0.9,
+          "noite": 0.5
         },
         "icon_seamless": {
           "madrugada": 0.0,
-          "manha": 2.0,
-          "tarde": 4.0,
-          "noite": 9.8
+          "manha": 0.0,
+          "tarde": 8.5,
+          "noite": 12.9
         },
         "best_match": {
           "madrugada": 0.0,
@@ -578,30 +578,30 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 7.8,
-          "manha": 32.7,
-          "tarde": 2.0,
-          "noite": 0.9
+          "madrugada": 1.8,
+          "manha": 7.1,
+          "tarde": 3.1,
+          "noite": 1.9
         }
       },
       "2026-12-20": {
         "ecmwf_ifs025": {
-          "madrugada": 2.0,
-          "manha": 0.6,
-          "tarde": 2.1,
-          "noite": 1.2
+          "madrugada": 1.1,
+          "manha": 0.3,
+          "tarde": 10.7,
+          "noite": 1.9
         },
         "gfs_seamless": {
           "madrugada": 0.0,
-          "manha": 0.4,
-          "tarde": 0.3,
-          "noite": 0.4
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
         },
         "icon_seamless": {
-          "madrugada": 4.9,
+          "madrugada": 1.2,
           "manha": 0.0,
-          "tarde": 2.1,
-          "noite": 0.3
+          "tarde": 2.3,
+          "noite": 2.5
         },
         "best_match": {
           "madrugada": 0.0,
@@ -610,27 +610,27 @@
           "noite": 0.0
         },
         "openweathermap": {
-          "madrugada": 0.1,
-          "manha": 0.2,
-          "tarde": 0.9,
-          "noite": 1.4
+          "madrugada": 0.4,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.3
         }
       },
       "2026-12-21": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 1.6,
-          "noite": 2.4
+          "tarde": 3.1,
+          "noite": 1.4
         },
         "gfs_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 1.2
+          "tarde": 0.5,
+          "noite": 0.7
         },
         "icon_seamless": {
-          "madrugada": 0.0,
+          "madrugada": 0.3,
           "manha": 0.0,
           "tarde": 0.0,
           "noite": 0.0
@@ -644,28 +644,28 @@
         "openweathermap": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 0.0,
+          "tarde": 0.1,
           "noite": 0.0
         }
       },
       "2026-12-22": {
         "ecmwf_ifs025": {
-          "madrugada": 0.8,
-          "manha": 0.2,
-          "tarde": 0.6,
-          "noite": 0.4
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 3.2,
+          "noite": 6.4
         },
         "gfs_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 6.8,
-          "noite": 4.0
+          "tarde": 6.4,
+          "noite": 4.4
         },
         "icon_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 2.2,
-          "noite": 9.3
+          "tarde": 0.0,
+          "noite": 0.6
         },
         "best_match": {
           "madrugada": 0.0,
@@ -677,21 +677,21 @@
       "2026-12-23": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.6
+          "manha": 0.2,
+          "tarde": 0.4,
+          "noite": 0.0
         },
         "gfs_seamless": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 24.3,
-          "noite": 3.1
+          "tarde": 6.1,
+          "noite": 5.9
         },
         "icon_seamless": {
-          "madrugada": 0.8,
+          "madrugada": 0.0,
           "manha": 0.0,
           "tarde": 0.0,
-          "noite": 0.0
+          "noite": 2.7
         },
         "best_match": {
           "madrugada": 0.0,
@@ -702,16 +702,16 @@
       },
       "2026-12-24": {
         "ecmwf_ifs025": {
-          "madrugada": 1.2,
-          "manha": 0.6,
-          "tarde": 1.8,
-          "noite": 1.2
+          "madrugada": 0.0,
+          "manha": 0.0,
+          "tarde": 0.0,
+          "noite": 0.0
         },
         "gfs_seamless": {
-          "madrugada": 0.2,
-          "manha": 0.0,
-          "tarde": 0.4,
-          "noite": 1.3
+          "madrugada": 2.6,
+          "manha": 1.8,
+          "tarde": 3.9,
+          "noite": 12.1
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -730,14 +730,14 @@
         "ecmwf_ifs025": {
           "madrugada": 0.0,
           "manha": 0.0,
-          "tarde": 0.6,
-          "noite": 1.2
+          "tarde": 0.0,
+          "noite": 2.2
         },
         "gfs_seamless": {
-          "madrugada": 0.7,
-          "manha": 0.0,
-          "tarde": 1.3,
-          "noite": 3.7
+          "madrugada": 0.4,
+          "manha": 0.2,
+          "tarde": 9.0,
+          "noite": 9.6
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -754,16 +754,16 @@
       },
       "2026-12-26": {
         "ecmwf_ifs025": {
-          "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 2.4,
-          "noite": 8.4
+          "madrugada": 4.4,
+          "manha": 0.6,
+          "tarde": 2.0,
+          "noite": 1.6
         },
         "gfs_seamless": {
-          "madrugada": 0.1,
+          "madrugada": 0.6,
           "manha": 0.0,
-          "tarde": 0.2,
-          "noite": 9.8
+          "tarde": 6.8,
+          "noite": 10.7
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -780,16 +780,16 @@
       },
       "2026-12-27": {
         "ecmwf_ifs025": {
-          "madrugada": 9.4,
-          "manha": 4.6,
-          "tarde": 0.4,
-          "noite": 0.0
+          "madrugada": 0.0,
+          "manha": 0.6,
+          "tarde": 3.8,
+          "noite": 5.4
         },
         "gfs_seamless": {
-          "madrugada": 0.2,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 2.9
+          "madrugada": 0.4,
+          "manha": 1.0,
+          "tarde": 0.3,
+          "noite": 0.3
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -806,16 +806,16 @@
       },
       "2026-12-28": {
         "ecmwf_ifs025": {
-          "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.0
+          "madrugada": 0.4,
+          "manha": 2.8,
+          "tarde": 9.8,
+          "noite": 8.6
         },
         "gfs_seamless": {
-          "madrugada": 8.4,
-          "manha": 0.1,
-          "tarde": 0.5,
-          "noite": 0.3
+          "madrugada": 0.7,
+          "manha": 0.9,
+          "tarde": 1.4,
+          "noite": 0.2
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -832,16 +832,16 @@
       },
       "2026-12-29": {
         "ecmwf_ifs025": {
-          "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.0
+          "madrugada": 0.4,
+          "manha": 0.4,
+          "tarde": 2.2,
+          "noite": 2.8
         },
         "gfs_seamless": {
-          "madrugada": 1.7,
-          "manha": 2.3,
-          "tarde": 10.8,
-          "noite": 2.5
+          "madrugada": 0.1,
+          "manha": 0.3,
+          "tarde": 0.2,
+          "noite": 0.9
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -859,15 +859,15 @@
       "2026-12-30": {
         "ecmwf_ifs025": {
           "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.0
+          "manha": 0.4,
+          "tarde": 2.2,
+          "noite": 2.8
         },
         "gfs_seamless": {
           "madrugada": 0.4,
-          "manha": 0.1,
+          "manha": 0.0,
           "tarde": 0.0,
-          "noite": 0.3
+          "noite": 0.0
         },
         "icon_seamless": {
           "madrugada": 0.0,
@@ -891,9 +891,9 @@
         },
         "gfs_seamless": {
           "madrugada": 0.0,
-          "manha": 0.0,
-          "tarde": 0.0,
-          "noite": 0.0
+          "manha": 0.2,
+          "tarde": 0.8,
+          "noite": 1.5
         },
         "icon_seamless": {
           "madrugada": 0.0,
