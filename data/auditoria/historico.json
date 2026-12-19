@@ -7210,6 +7210,38 @@
         "best_match": 100.0,
         "persistencia": 87.5
       }
+    },
+    "2026-12-18": {
+      "15_dias": {
+        "ecmwf_ifs025": 95.7,
+        "gfs_seamless": 81.6,
+        "icon_seamless": 95.7,
+        "best_match": 95.7,
+        "persistencia": 95.7
+      },
+      "7_dias": {
+        "ecmwf_ifs025": 95.7,
+        "gfs_seamless": 93.3,
+        "icon_seamless": 95.7,
+        "best_match": 95.7,
+        "persistencia": 95.7
+      },
+      "3_dias": {
+        "ecmwf_ifs025": 91.2,
+        "gfs_seamless": 92.1,
+        "icon_seamless": 95.7,
+        "openweathermap": 97.1,
+        "best_match": 95.7,
+        "persistencia": 95.7
+      },
+      "1_dia": {
+        "ecmwf_ifs025": 95.7,
+        "gfs_seamless": 97.5,
+        "icon_seamless": 95.7,
+        "openweathermap": 97.7,
+        "best_match": 95.7,
+        "persistencia": 95.7
+      }
     }
   },
   "itajai": {
@@ -14452,6 +14484,38 @@
         "openweathermap": 100.0,
         "best_match": 100.0,
         "persistencia": 87.5
+      }
+    },
+    "2026-12-18": {
+      "15_dias": {
+        "ecmwf_ifs025": 95.6,
+        "gfs_seamless": 77.8,
+        "icon_seamless": 95.6,
+        "best_match": 95.6,
+        "persistencia": 95.6
+      },
+      "7_dias": {
+        "ecmwf_ifs025": 95.6,
+        "gfs_seamless": 97.8,
+        "icon_seamless": 95.6,
+        "best_match": 95.6,
+        "persistencia": 95.6
+      },
+      "3_dias": {
+        "ecmwf_ifs025": 91.1,
+        "gfs_seamless": 94.5,
+        "icon_seamless": 95.6,
+        "openweathermap": 97.1,
+        "best_match": 95.6,
+        "persistencia": 95.6
+      },
+      "1_dia": {
+        "ecmwf_ifs025": 95.6,
+        "gfs_seamless": 99.6,
+        "icon_seamless": 95.6,
+        "openweathermap": 97.7,
+        "best_match": 95.6,
+        "persistencia": 95.6
       }
     }
   }
