@@ -10511,6 +10511,54 @@
       "total_dia": 0.0
     }
   },
+  "2026-12-19": {
+    "balneario_camboriu": {
+      "status": "provisorio_reanalise",
+      "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-12-19",
+      "periodos": {
+        "madrugada": {
+          "mm": 0.2,
+          "classificacao": "garoa"
+        },
+        "manha": {
+          "mm": 5.9,
+          "classificacao": "moderada"
+        },
+        "tarde": {
+          "mm": 5.7,
+          "classificacao": "moderada"
+        },
+        "noite": {
+          "mm": 4.3,
+          "classificacao": "moderada"
+        }
+      },
+      "total_dia": 16.1
+    },
+    "itajai": {
+      "status": "provisorio_reanalise",
+      "fonte": "Open-Meteo Archive (best_match, reanálise) — 2026-12-19",
+      "periodos": {
+        "madrugada": {
+          "mm": 0.3,
+          "classificacao": "garoa"
+        },
+        "manha": {
+          "mm": 6.0,
+          "classificacao": "moderada"
+        },
+        "tarde": {
+          "mm": 4.5,
+          "classificacao": "moderada"
+        },
+        "noite": {
+          "mm": 5.8,
+          "classificacao": "moderada"
+        }
+      },
+      "total_dia": 16.6
+    }
+  },
   "2026-05-14": {
     "balneario_camboriu": {
       "status": "provisorio_reanalise",
